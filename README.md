@@ -18,7 +18,7 @@
 
 ## 📫 Cómo contactarme
 
-* 💼 **LinkedIn:** [Mi Perfil de LinkedIn](https://www.linkedin.com/in/mateoandrioli/)
-* ✉️ **Email:** [tu-email@itba.edu.ar](mailto:mandrioli@itba.edu.ar)
+* 💼 **LinkedIn:** [Mi Perfil](https://www.linkedin.com/in/mateoandrioli/)
+* ✉️ **Email:** [mandrioli@itba.edu.ar](mailto:mandrioli@itba.edu.ar)
 
 ---
