@@ -34,6 +34,13 @@ Estudio Ingeniería en Informática en el ITBA. Me interesan sobre todo el backe
       <p><code>C</code> <code>Flex</code> <code>Bison</code> <code>Raylib</code></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/matsdah/Protocolos_De_Comunicacion-Grupo-19">EstoiSOCKS</a></h3>
+      <p>Servidor proxy SOCKSv5 no bloqueante, con autenticación, métricas y configuración en caliente. En una prueba de una hora atendió 178 522 túneles sin errores ni fugas de memoria. Proyecto en equipo.</p>
+      <p><code>C</code> <code>epoll</code> <code>Sockets</code> <code>pthreads</code></p>
+    </td>
+  </tr>
 </table>
 
 ## Stack
