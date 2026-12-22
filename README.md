@@ -1,24 +1,47 @@
-# ¡Hola! Soy Mateo
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Mateo Andrioli. Backend e IA. Ingeniería Informática, ITBA." width="100%">
+</picture>
 
-## 🧑‍💻 Sobre mí
+Estudio Ingeniería en Informática en el ITBA. Me interesan sobre todo el backend y la inteligencia artificial, y estoy abierto a colaborar en proyectos de código abierto y hackathons.
 
-* 🎓 Estudiante de 4to año de **Ingeniería en Informática** en **ITBA** (Instituto Tecnológico de Buenos Aires).
-* 🧠 Apasionado por el desarrollo backend principalmente y la inteligencia artificial.
-* 🎧 No puedo programar sin música.  
-* 👯 Estoy abierto a colaborar en proyectos de código abierto y hackathons.
+[LinkedIn](https://www.linkedin.com/in/mateoandrioli/) · [mandrioli@itba.edu.ar](mailto:mandrioli@itba.edu.ar)
 
-## 🛠️ Tech
+## Proyectos
 
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
-![Assembly](https://img.shields.io/badge/Assembly-525252?style=flat&logo=gnu&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vue.js&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/matsdah/Programa-Laboratorio-De-Sueno-y-Memoria-ITBA">Laboratorio de Sueño y Memoria</a></h3>
+      <p>Software libre para visualizar polisomnografías, clasificar las fases del sueño y analizar bioseñales. Integra un clasificador de machine learning (YASA) que sugiere fases para que el investigador las confirme.</p>
+      <p><code>Python</code> <code>PySide6</code> <code>MNE</code> <code>SciPy</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/MediSync-Team/medisync-api">MediSync</a></h3>
+      <p>API de una plataforma de turnos médicos con pagos, telemedicina, lista de espera y recordatorios automáticos. Proyecto en equipo, con clientes web y mobile.</p>
+      <p><code>TypeScript</code> <code>Express</code> <code>Prisma</code> <code>PostgreSQL</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/matsdah/MASS-OS">MASS OS</a></h3>
+      <p>Kernel x86-64 que arranca sin sistema operativo debajo: manejo de memoria, scheduling con prioridades, semáforos, pipes, syscalls y shell propia. Proyecto en equipo.</p>
+      <p><code>C</code> <code>Assembly</code> <code>QEMU</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/matsdah/StoryScript">StoryScript</a></h3>
+      <p>Un lenguaje para escribir novelas visuales, con su compilador y un reproductor para jugarlas. Proyecto en equipo.</p>
+      <p><code>C</code> <code>Flex</code> <code>Bison</code> <code>Raylib</code></p>
+    </td>
+  </tr>
+</table>
 
-## 📫 Cómo contactarme
+## Stack
 
-* 💼 **LinkedIn:** [Mi Perfil](https://www.linkedin.com/in/mateoandrioli/)
-* ✉️ **Email:** [mandrioli@itba.edu.ar](mailto:mandrioli@itba.edu.ar)
+**Uso seguido:** `Python` `TypeScript` `Node.js` `PostgreSQL` `C`
+
+**También usé:** `Java` `Kotlin` `Vue.js` `Assembly`
 
 ---
+
+🎧 No puedo programar sin música.
