@@ -45,10 +45,6 @@ Estudio Ingeniería en Informática en el ITBA. Me interesan sobre todo el backe
 
 ## Stack
 
-**Uso seguido:** `Python` `TypeScript` `Node.js` `PostgreSQL` `C`
-
-**También usé:** `Java` `Kotlin` `Vue.js` `Assembly`
+**Uso seguido:** `Python` `TypeScript` `Node.js` `PostgreSQL` `C`, `Java` `Kotlin` `Vue.js` `Assembly`
 
 ---
-
-🎧 No puedo programar sin música.
