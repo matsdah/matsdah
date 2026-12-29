@@ -12,20 +12,20 @@ Estudio Ingeniería en Informática en el ITBA. Me interesan sobre todo el backe
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <h3><a href="https://github.com/matsdah/Protocolos_De_Comunicacion-Grupo-19">EstoiSOCKS</a></h3>
-      <p>Servidor proxy SOCKSv5 no bloqueante, con autenticación, métricas y configuración en caliente. En una prueba de una hora atendió 178 522 túneles sin errores ni fugas de memoria. Proyecto en equipo.</p>
+      <h3><a href="https://github.com/matsdah/EstoiSOCKS">EstoiSOCKS</a></h3>
+      <p>Servidor proxy SOCKSv5 no bloqueante, con autenticación, métricas y configuración en caliente. En las pruebas sostuvo 5000 túneles simultáneos sin errores y una hora de carga sin fugas de memoria. Proyecto en equipo.</p>
       <p><code>C</code> <code>epoll</code> <code>Sockets</code> <code>pthreads</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/matsdah/StoryScript">StoryScript</a></h3>
+      <h3><a href="https://github.com/matsdah/Story-Script">StoryScript</a></h3>
       <p>Un lenguaje para escribir novelas visuales, con su compilador y un reproductor para jugarlas. Proyecto en equipo.</p>
       <p><code>C</code> <code>Flex</code> <code>Bison</code> <code>Raylib</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/matsdah/ChompChamps">ChompChamps</a></h3>
-      <p>Juego de tablero donde cada jugador es un proceso independiente. Compiten por las celdas de mayor puntaje y se coordinan con memoria compartida, semáforos y pipes. Proyecto en equipo.</p>
+      <h3><a href="https://github.com/matsdah/Chomp-Champs">ChompChamps</a></h3>
+      <p>Juego de tablero donde cada jugador es un proceso independiente. Se coordinan con memoria compartida, semáforos y pipes. Incluye cinco IAs y se puede jugar con el teclado. Proyecto en equipo.</p>
       <p><code>C</code> <code>POSIX</code> <code>IPC</code> <code>Docker</code></p>
     </td>
   </tr>
