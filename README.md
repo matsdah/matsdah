@@ -5,7 +5,7 @@
 
 Estudio Ingeniería en Informática en el ITBA. Me interesan sobre todo el backend y la inteligencia artificial, y estoy abierto a colaborar en proyectos de código abierto y hackathons.
 
-[LinkedIn](https://www.linkedin.com/in/mateoandrioli/) · [mandrioli@itba.edu.ar](mailto:mandrioli@itba.edu.ar)
+[Portfolio](https://www.mateoandrioli.com/) · [LinkedIn](https://www.linkedin.com/in/mateoandrioli/) · [mandrioli@itba.edu.ar](mailto:mandrioli@itba.edu.ar)
 
 ## Proyectos
 
