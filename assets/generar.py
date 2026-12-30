@@ -157,7 +157,7 @@ def lineas(s,maximo):
     return out
 
 def rotulo(t):
-    return lambda ink,*_: wrap(ancho(t,A)*3,21,t,f'<path fill="{ink}" d="{text(t,A,0,0,3)[0]}"/>')
+    return lambda ink,*_: wrap(ancho(t,A)*2,14,t,f'<path fill="{ink}" d="{text(t,A,0,0,2)[0]}"/>')
 def linea(ink,mut,c1,c0,cur,bug): return wrap(836,4,'Línea divisora',f'<path fill="{c0}" d="M0 0h836v4H0z"/>')
 def parrafos(ps,w,color=None):
     y=2; o=[]
@@ -171,9 +171,10 @@ def enlace(t):
     return lambda ink,mut,c1,*_: wrap(w+18,24,t,f'<path fill="{c1}" d="{text(t,F,0,2,2)[0]}M0 20h{w}v2h-{w}z"/>')
 ICONOS=json.load(open(OUT+'/iconos.json'))
 def icono(clave,t):
-    # logo de 24x24 a escala 2 con el nombre debajo; entran cinco por fila
-    d=ICONOS[clave]; dib=''.join(f'<path fill="{c}" d="{bmp(["".join("1" if x==k else "0" for x in f) for f in d["filas"]],0,0,2)}"/>\n' for k,c in d['colores'].items())
-    return lambda ink,*_: wrap(162,88,t,dib+f'<path fill="{ink}" d="{text(t,F,0,60,2)[0]}"/>')
+    # logo de 24x24 con el nombre al lado, en gris y del ancho justo
+    d=ICONOS[clave]; dib=''.join(f'<path fill="{c}" d="{bmp(["".join("1" if x==k else "0" for x in f) for f in d["filas"]],0,0,1)}"/>\n' for k,c in d['colores'].items())
+    w=round(32+ancho(t,F)*1.5+14)
+    return lambda ink,mut,*_: wrap(w,30,t,dib+f'<path fill="{mut}" shape-rendering="auto" d="{text(t,F,32,7,1.5)[0]}"/>')
 
 save('banner',svg)
 save('linea',linea)
