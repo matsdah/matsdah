@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Mateo Andrioli. Backend e IA. Ingeniería Informática, ITBA." width="100%">
+  <img src="assets/banner-light.svg" alt="Mateo Andrioli. Sistemas, Backend, Desarrollo Web, Gestión. Ingeniería Informática, ITBA." width="100%">
 </picture>
 
 Estudio Ingeniería en Informática en el ITBA. Me interesan sobre todo el backend y la inteligencia artificial, y estoy abierto a colaborar en proyectos de código abierto y hackathons.
