@@ -3,7 +3,9 @@
   <img src="assets/banner-light.svg" alt="Mateo Andrioli. Sistemas, Backend, Desarrollo Web, Gestión. Ingeniería Informática, ITBA." width="100%">
 </picture>
 
-Estudio Ingeniería en Informática en el ITBA. Me interesan sobre todo el backend y la inteligencia artificial, y estoy abierto a colaborar en proyectos de código abierto y hackathons.
+Estudiante de 4to año de Ingeniería Informática en ITBA Universidad, con enfoque en sistemas operativos, desarrollo backend y diseño web. Tengo un perfil puente entre lo técnico, el trabajo en equipo utilizando habilidades blandas y el aprendizaje autodidacta.
+
+Estoy buscando una oportunidad de pasantía en una organización que me ayude a aprender, explorar nuevas tecnologías y mejorar mis habilidades técnicas.
 
 [Portfolio](https://www.mateoandrioli.com/) · [LinkedIn](https://www.linkedin.com/in/mateoandrioli/) · [mandrioli@itba.edu.ar](mailto:mandrioli@itba.edu.ar)
 
