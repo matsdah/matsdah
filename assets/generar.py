@@ -21,7 +21,7 @@ F={ # tipografía chica, 7 filas + descendente
 'a':'0000 0000 0110 0001 0111 1001 0111','á':'0010 0100 0110 0001 0111 1001 0111','c':'0000 0000 0111 1000 1000 1000 0111','k':'1000 1000 1001 1010 1100 1010 1001',
 'e':'0000 0000 0110 1001 1111 1000 0111','n':'0000 0000 1110 1001 1001 1001 1001','d':'0001 0001 0111 1001 1001 1001 0111','g':'0000 0000 0111 1001 1001 0111 0001 0110',
 'i':'1 0 1 1 1 1 1','í':'001 010 000 010 010 010 010','r':'000 000 101 110 100 100 100','f':'011 100 111 100 100 100 100','o':'0000 0000 0110 1001 1001 1001 0110',
-'m':'00000 00000 11110 10101 10101 10101 10101','t':'010 010 111 010 010 010 001',',':'00 00 00 00 00 01 01 10','.':'0 0 0 0 0 0 1',' ':'00 '*7,
+'m':'00000 00000 11110 10101 10101 10101 10101','t':'010 010 111 010 010 010 001',',':'00 00 00 00 00 01 01 10','.':'0 0 0 0 0 0 1',' ':'00 '*7,'@':'01110 10001 10111 10101 10111 10000 01111',
 'S':'01111 10000 10000 01110 00001 00001 11110','D':'11110 10001 10001 10001 10001 10001 11110','W':'10001 10001 10001 10101 10101 11011 10001','G':'01111 10000 10000 10011 10001 10001 01111',
 's':'0000 0000 0111 1000 0110 0001 1110','l':'10 10 10 10 10 10 01','b':'1000 1000 1110 1001 1001 1001 1110','ó':'0010 0100 0110 1001 1001 1001 0110',
 'é':'0010 0100 0110 1001 1111 1000 0111','ú':'0010 0100 0000 1001 1001 1001 0111','ñ':'0101 1010 0000 1110 1001 1001 1001','u':'0000 0000 1001 1001 1001 1001 0111',
@@ -181,16 +181,24 @@ def tarjeta(titulo,texto,tec,dibujo,color):
     return f
 def rotulo(t):
     return lambda ink,*_: wrap(ancho(t,A)*3,21,t,f'<path fill="{ink}" d="{text(t,A,0,0,3)[0]}"/>')
-def divisor(dibujo,color):
-    # fila de puntos con un personaje al principio
-    def f(ink,mut,c1,c0,cur,bug):
-        puntos=''.join(f'M{x} 12h4v4h-4z' for x in range(48,836,16))
-        return wrap(836,28,'Línea divisora',f'<path fill="{c0}" d="{puntos}"/><path fill="{cur if color=="cur" else bug}" d="{bmp(dibujo,0,0,3)}"/>')
-    return f
+def linea(ink,mut,c1,c0,cur,bug): return wrap(836,4,'Línea divisora',f'<path fill="{c0}" d="M0 0h836v4H0z"/>')
+def parrafo(t,filas):
+    # columna del ancho de una tarjeta: dos en computadora, una en celular
+    L=lineas(t,CW//2-4); assert len(L)<=filas,L
+    return lambda ink,*_: wrap(CW,filas*24,t,'\n'.join(f'<path fill="{ink}" d="{text(l,F,0,2+24*n_,2)[0]}"/>' for n_,l in enumerate(L)))
+def enlace(t):
+    w=ancho(t,F)*2
+    return lambda ink,mut,c1,*_: wrap(w+18,24,t,f'<path fill="{c1}" d="{text(t,F,0,2,2)[0]}M0 20h{w}v2h-{w}z"/>')
+def etiqueta(t):
+    w=ancho(t,F)*2+20
+    return lambda ink,mut,c1,c0,*_: wrap(w+4,36,t,f'<path fill="{c0}" d="M2 0H{w-2}v2H2zM2 28H{w-2}v2H2zM0 2h2v26H0zM{w-2} 2h2v26h-2z"/><path fill="{c1}" d="{text(t,F,10,8,2)[0]}"/>')
 
 save('banner',svg)
-save('linea-1',divisor(ch1,'cur'))
-save('linea-2',divisor(bug1,'bug'))
+save('linea',linea)
+save('presentacion-1',parrafo('Estudiante de 4to año de Ingeniería Informática en ITBA Universidad, con enfoque en sistemas operativos, desarrollo backend y diseño web. Tengo un perfil puente entre lo técnico, el trabajo en equipo utilizando habilidades blandas y el aprendizaje autodidacta.',8))
+save('presentacion-2',parrafo('Estoy buscando una oportunidad de pasantía en una organización que me ayude a aprender, explorar nuevas tecnologías y mejorar mis habilidades técnicas.',4))
+for k,t in (('portfolio','Portfolio'),('linkedin','LinkedIn'),('email','mandrioli@itba.edu.ar')): save('enlace-'+k,enlace(t))
+for t in ('Python','TypeScript','Node.js','PostgreSQL','C','Java','Kotlin','Vue.js','Assembly'): save('stack-'+t.lower().replace('.',''),etiqueta(t))
 save('titulo-proyectos',rotulo('PROYECTOS'))
 save('titulo-stack',rotulo('STACK'))
 TARJETAS={ # archivo: (título, descripción de hasta 4 líneas, tecnologías, dibujo, color)

@@ -3,15 +3,20 @@
   <img src="assets/banner-light.svg" alt="Mateo Andrioli. Sistemas, Backend, Desarrollo Web, Gestión. Ingeniería Informática, ITBA." width="100%">
 </picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/linea-1-dark.svg"><img src="assets/linea-1-light.svg" alt="" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/linea-dark.svg"><img src="assets/linea-light.svg" alt="" width="100%"></picture>
 
-Estudiante de 4to año de Ingeniería Informática en ITBA Universidad, con enfoque en sistemas operativos, desarrollo backend y diseño web. Tengo un perfil puente entre lo técnico, el trabajo en equipo utilizando habilidades blandas y el aprendizaje autodidacta.
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/presentacion-1-dark.svg"><img src="assets/presentacion-1-light.svg" alt="Estudiante de 4to año de Ingeniería Informática en ITBA Universidad, con enfoque en sistemas operativos, desarrollo backend y diseño web. Tengo un perfil puente entre lo técnico, el trabajo en equipo utilizando habilidades blandas y el aprendizaje autodidacta." width="410" align="top"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/presentacion-2-dark.svg"><img src="assets/presentacion-2-light.svg" alt="Estoy buscando una oportunidad de pasantía en una organización que me ayude a aprender, explorar nuevas tecnologías y mejorar mis habilidades técnicas." width="410" align="top"></picture>
+</p>
 
-Estoy buscando una oportunidad de pasantía en una organización que me ayude a aprender, explorar nuevas tecnologías y mejorar mis habilidades técnicas.
+<p>
+<a href="https://www.mateoandrioli.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/enlace-portfolio-dark.svg"><img src="assets/enlace-portfolio-light.svg" alt="Portfolio"></picture></a>
+<a href="https://www.linkedin.com/in/mateoandrioli/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/enlace-linkedin-dark.svg"><img src="assets/enlace-linkedin-light.svg" alt="LinkedIn"></picture></a>
+<a href="mailto:mandrioli@itba.edu.ar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/enlace-email-dark.svg"><img src="assets/enlace-email-light.svg" alt="mandrioli@itba.edu.ar"></picture></a>
+</p>
 
-[Portfolio](https://www.mateoandrioli.com/) · [LinkedIn](https://www.linkedin.com/in/mateoandrioli/) · [mandrioli@itba.edu.ar](mailto:mandrioli@itba.edu.ar)
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/linea-2-dark.svg"><img src="assets/linea-2-light.svg" alt="" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/linea-dark.svg"><img src="assets/linea-light.svg" alt="" width="100%"></picture>
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-proyectos-dark.svg"><img src="assets/titulo-proyectos-light.svg" alt="Proyectos"></picture></h3>
 
@@ -26,6 +31,14 @@ Estoy buscando una oportunidad de pasantía en una organización que me ayude a 
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titulo-stack-dark.svg"><img src="assets/titulo-stack-light.svg" alt="Stack"></picture></h3>
 
-**Uso seguido:** `Python` `TypeScript` `Node.js` `PostgreSQL` `C`, `Java` `Kotlin` `Vue.js` `Assembly`
-
----
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-python-dark.svg"><img src="assets/stack-python-light.svg" alt="Python"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-typescript-dark.svg"><img src="assets/stack-typescript-light.svg" alt="TypeScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-nodejs-dark.svg"><img src="assets/stack-nodejs-light.svg" alt="Node.js"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-postgresql-dark.svg"><img src="assets/stack-postgresql-light.svg" alt="PostgreSQL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-c-dark.svg"><img src="assets/stack-c-light.svg" alt="C"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-java-dark.svg"><img src="assets/stack-java-light.svg" alt="Java"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-kotlin-dark.svg"><img src="assets/stack-kotlin-light.svg" alt="Kotlin"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-vuejs-dark.svg"><img src="assets/stack-vuejs-light.svg" alt="Vue.js"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-assembly-dark.svg"><img src="assets/stack-assembly-light.svg" alt="Assembly"></picture>
+</p>
